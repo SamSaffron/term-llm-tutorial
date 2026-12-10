@@ -6,7 +6,7 @@ from pathlib import Path
 import hashlib, urllib.request, os
 ROOT=Path(__file__).resolve().parent.parent
 ASSETS=[
- ('linux.bin','https://i.copy.sh/buildroot-bzimage68.bin','507a759c70ab7a490a233be454d0b5b88bc667956a410b531cb4edc091e2eb1c'),
+ ('linux.bin','https://cdn.jsdelivr.net/gh/UPB-CS-ISO/v86-images@1.0/buildroot-bzimage68.bin','507a759c70ab7a490a233be454d0b5b88bc667956a410b531cb4edc091e2eb1c'),
  ('seabios.bin','https://raw.githubusercontent.com/copy/v86/d96be774e549a83371b038b86e819804c96b921f/bios/seabios.bin','73e3f359102e3a9982c35fce98eb7cd08f18303ac7f1ba6ebfbe6cdc1c244d98'),
  ('vgabios.bin','https://raw.githubusercontent.com/copy/v86/d96be774e549a83371b038b86e819804c96b921f/bios/vgabios.bin','a4bc0d80cc3ca028c73dafa8fee396b8d054ce87ebd8abfbd31b06b437607880'),
 ]

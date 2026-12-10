@@ -25,7 +25,7 @@ This Git repository contains authored source, the npm lockfile, native build rec
 
 `public/boot-assets.mjs` is authoritative for pinned URLs and SHA-256 verification:
 
-- Linux/Buildroot image: https://i.copy.sh/buildroot-bzimage68.bin , SHA256507a759c70ab7a490a233be454d0b5b88bc667956a410b531cb4edc091e2eb1c. Boot identifies Linux6.8.12. Exact corresponding Buildroot configuration for that upstream image is not established.
+- Linux/Buildroot image: the v86 project's https://i.copy.sh/buildroot-bzimage68.bin , SHA256507a759c70ab7a490a233be454d0b5b88bc667956a410b531cb4edc091e2eb1c. Boot identifies Linux6.8.12. Exact corresponding Buildroot configuration for that upstream image is not established. `i.copy.sh` now sends `Access-Control-Allow-Origin` only for `https://copy.sh`, so browsers fetch the byte-identical public mirror https://cdn.jsdelivr.net/gh/UPB-CS-ISO/v86-images@1.0/buildroot-bzimage68.bin instead; the pinned SHA-256 is unchanged and still enforced.
 - SeaBIOS and VGA BIOS: fetched from the pinned v86 source tree d96be774e549a83371b038b86e819804c96b921f. Their hashes are in the boot module. Exact upstream firmware build correspondence is not claimed.
 
 These three files are fetched directly by the visiting browser, never committed or redistributed by the tutorial host. Do not add cached copies to Git or the staging allowlist without resolving their corresponding-source obligations. Generic upstream Linux/Buildroot links are not proof of the exact image's complete corresponding source.
